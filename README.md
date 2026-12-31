@@ -19,7 +19,7 @@ A Lean 4 library of analysis and geometry on top of [Mathlib](https://github.com
 | **De Rham's theorem**: closed modulo exact forms are the cohomology of the constant sheaf | `DeRhamSheaf.bijective_deRhamMap` |
 | Harmonic forms in `L²` are smooth, also on incomplete manifolds; Kodaira's decomposition of `L²` | `LpForm.exists_contMDiffFormOn_of_mem_harmonic`, `LpForm.exists_mem_closedCoclosed_isTestForm_seq` |
 | **Riemann–Roch** on compact Riemann surfaces, for divisors and line bundles; Serre duality for vector bundles | `RiemannSurface.finrank_sections_twist_sub`, `RiemannSurface.SerrePair.serreDuality` |
-| `dim H¹(M; ℝ) = 2g` | `RiemannSurface.finrank_deRham_real_eq_two_mul` |
+| `dim H¹(M; ℝ) = 2g` for a compact connected Riemann surface with `g` independent holomorphic 1-forms | `RiemannSurface.finrank_deRham_real_eq_two_mul` |
 | **Schauder** interior estimates; the Dirichlet problem for second-order elliptic equations | `SecondOrderOp.exists_interior_estimate`, `SecondOrderOp.exists_isDirichletSolution` |
 | Rellich's theorem for elliptic operators of first order on every bounded open set | `FirstOrder.IsElliptic.hasCompactEmbedding_dirichletOp` |
 | The Fredholm index of closed operators, and its stability in the gap topology | `LinearPMap.IsFredholm.index_eq`, `LinearPMap.IsFredholm.eventually_index_eq` |

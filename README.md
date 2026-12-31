@@ -50,7 +50,13 @@ A Lean 4 library of analysis and geometry on top of [Mathlib](https://github.com
 
 ## Use
 
-Lean 4.37.1 and Mathlib v4.37.1. In your `lakefile.toml`:
+Lean 4.37.1 and Mathlib v4.37.1. Clone the library into your project:
+
+```
+git clone https://github.com/tarab-ai/geomlib
+```
+
+and add to your `lakefile.toml`:
 
 ```toml
 [leanOptions]
@@ -58,9 +64,10 @@ maxSynthPendingDepth = 3
 
 [[require]]
 name = "geomlib"
-git = "https://github.com/tarab-ai/geomlib"
-rev = "v1.0.0"
+path = "geomlib"
 ```
+
+This repository uses SHA-256 object names. Lake 4.37.1 cannot fetch such a repository through `git = "..."`, so the library is required by path.
 
 `maxSynthPendingDepth = 3` is the value Mathlib uses for itself. Lean's default is lower, and options are not passed on to other projects; without this line Lean may fail to find norms on spaces of linear maps between spaces of linear maps.
 

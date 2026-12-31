@@ -7,7 +7,7 @@ open Lean Elab Command
 
 run_cmd do
   let env ← getEnv
-  let mut n := 0
+  let mut n : Nat := 0
   let mut bad : Array Name := #[]
   let mut used : NameSet := {}
   for (m, d) in env.header.moduleNames.zip env.header.moduleData do

@@ -750,6 +750,7 @@ import Geomlib.Analysis.PowerSeriesUnitDisc
 import Geomlib.Analysis.SpecialFunctions.DigammaSeries
 import Geomlib.Analysis.SpecialFunctions.GaussSeries
 import Geomlib.Analysis.SpecialFunctions.GaussSeriesLog
+import Geomlib.Analysis.SpecialFunctions.ZetaBounds
 import Geomlib.Analysis.PosPartPow
 import Geomlib.Analysis.RayTaylor
 import Geomlib.Analysis.HorocyclicMidpoint

@@ -2,7 +2,7 @@
 
 A Lean 4 library of analysis and geometry on top of [Mathlib](https://github.com/leanprover-community/mathlib4): Hodge theory on manifolds, Riemannian geometry with its comparison theorems, eigenvalues of the Laplacian, unbounded operators and Fredholm index, second-order elliptic equations, compact Riemann surfaces, lattices and crystallographic groups, and sheaves on spaces glued from cones.
 
-268,000 lines in 784 files. There is no `sorry`, and the only axioms are Lean's three standard ones (`propext`, `Classical.choice`, `Quot.sound`).
+268,000 lines in 785 files. There is no `sorry`, and the only axioms are Lean's three standard ones (`propext`, `Classical.choice`, `Quot.sound`).
 
 **Who wrote it.** The library was written by Claude, an AI model made by Anthropic, in the Tarab AI lab; the operator is Züri Bar Yochay. Lean checks the proofs. The definitions and statements were reviewed by AI readers, and every part has examples that test them. If you find a definition that is not the right one, or a result that Mathlib already has, please open an issue.
 

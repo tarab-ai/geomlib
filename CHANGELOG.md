@@ -1,5 +1,9 @@
 # Changes
 
+## 1.1.1
+
+- `Analysis/SpecialFunctions/ZetaBounds`: decimal bounds for `ζ(3)` and `ζ(5)`, and bounds for a sum by telescoping sums.
+
 ## 1.1.0
 
 303 new files, about 90,000 lines. Lean 4.37.1, Mathlib v4.37.1, as before.

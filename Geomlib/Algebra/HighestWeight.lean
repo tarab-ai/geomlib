@@ -9,7 +9,7 @@ import Mathlib.Analysis.Matrix.Hermitian
 /-!
 # Highest-weight vectors in unitary representations
 
-Context (true and complete): pure mathematics, linear algebra. A representation of a compact Lie
+A representation of a compact Lie
 algebra on an inner product space `V` is described by its operators: symmetric operators `H i` which
 commute, the Cartan generators, and raising operators `e`, with `[H i, e] = α i • e` for a root
 `α : ι → ℝ`. The positive roots are those with `0 < ∑ f i α i` for a fixed functional `f`. The space

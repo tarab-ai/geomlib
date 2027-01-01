@@ -8,7 +8,7 @@ import Geomlib.Operators.CliffordRotations
 /-!
 # The spin representation of the Lie algebra of skew maps
 
-Context (true and complete): pure mathematics, linear algebra. For a Clifford representation `θ` of
+For a Clifford representation `θ` of
 `Θ` on `S` and skew maps `B` the operators `-½ cliffordBilin θ B` are a representation of the Lie
 algebra `so(Θ)` on `S`.
 

@@ -10,7 +10,7 @@ import Geomlib.Operators.FirstOrderFibre
 /-!
 # Sectors given by kernels, discrete symmetries and spectator fermions
 
-Context (true and complete): pure mathematics, functional analysis. We continue
+We continue
 `Geomlib.Operators.CliffordSectors`: there the eigenspaces of the generators of symmetries are
 sectors of the supercharges `D(h, m)`. Here are three other kinds of sectors, and facts on the index
 of the supercharges in a sector.
